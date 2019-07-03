@@ -23,6 +23,6 @@ Sprites, such as Planet and Spaceship, will inherit from a Sprite class. This wi
 
 # Scenes
 
-Each screen of the game (Menu screen, Config, Actual gameplay, You died, etc.) is implemented in a class that inherits from the Scene abstract class. These scenes will be managed by the Navigator class. When the Form receives an event, it sends it to the Navigator's current scene. This way I can keep the same window but have different user interfaces.
+Each screen of the game (Menu screen, Config, Actual gameplay, You died, etc.) is implemented in a class that inherits from the Scene abstract class. These scenes will be managed by the Navigator class. Each scene will basically be a System.Windows.Forms.Control that holds a reference to the Navigator, so that it can trigger switching scenes. This way I can keep the same window but have different user interfaces.
 
-I plan to use a stack in the Navigator, as this will allow me to follow the same navigation principles as mobile platforms (iOS and Android) which will be more intuitive for most users. I have decided against using C#'s EventHandlers as these will require more code for pausing scenes.
+I plan to use a stack in the Navigator, as this will allow me to follow the same navigation principles as mobile platforms (iOS and Android) which will be more intuitive for most users.
