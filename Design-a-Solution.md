@@ -16,3 +16,13 @@ constructor - Create objects
 * frameTimer.Tick - update objects and call Invalidate (tell the form to redraw). Also, check if dead
 * MouseMove - move
 * MouseDown - shoot / restart
+
+# Sprites
+
+Sprites, such as Planet and Spaceship, will inherit from a Sprite class. This will allow me to generalize the drawing and movement of the sprites.
+
+# Scenes
+
+Each screen of the game (Menu screen, Config, Actual gameplay, You died, etc.) is implemented in a class that inherits from the Scene abstract class. These scenes will be managed by the Navigator class. When the Form receives an event, it sends it to the Navigator's current scene. This way I can keep the same window but have different user interfaces.
+
+I plan to use a stack in the Navigator, as this will allow me to follow the same navigation principles as mobile platforms (iOS and Android) which will be more intuitive for most users.
