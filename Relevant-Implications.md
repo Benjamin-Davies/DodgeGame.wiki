@@ -57,7 +57,7 @@
 ### Social
 
 * Aliens are not a social group,
-* Is unlikely to cause offense to any terrestrial species,
+* Is unlikely to offend any terrestrial species,
 * It stereotypes aliens as reckless drivers,
 * It appeals to all social groups,
 * The target audience is young primary school students,
